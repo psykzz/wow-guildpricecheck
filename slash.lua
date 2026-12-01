@@ -17,7 +17,8 @@ local function ShowStatus()
         local color = ns.GetStatusColor(false, isLeader)
 
         print(string.format("|c%s[%s]|r - Rank: %d, Version: %s (%s)",
-            color, name, data.rank, data.version or "unknown", ns.IsPlayerActuallyOnline(name) and "online" or "offline"))
+            color, name, data.rank, data.version or "unknown",
+            ns.IsPlayerActuallyOnline(name) and "online" or "offline"))
     end
 
     local myColor = ns.GetStatusColor(true, myName == electedLeader)

@@ -581,7 +581,7 @@ frame:RegisterEvent("PLAYER_REGEN_ENABLED")
 
 local hasShownLoadedMessage = false
 
-frame:SetScript("OnEvent", function(self, event, ...)
+frame:SetScript("OnEvent", function(_, event, ...)
     if event == "ADDON_LOADED" then
         local loadedAddon = ...
         if loadedAddon == addonName then
